@@ -1,0 +1,103 @@
+/* General Layout */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+  
+  .portfolio-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+  }
+  
+  /* Profile Photo */
+  .profile-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #6c63ff;
+    margin-bottom: 15px;
+  }
+  
+  /* Name + Role */
+  .student-name {
+    font-size: 36px;
+    font-family: "Georgia", serif;
+    color: #6c63ff;
+    margin: 5px 0;
+  }
+  
+  .role {
+    font-size: 18px;
+    color: #0b6e4f;
+    font-style: italic;
+    margin-bottom: 15px;
+  }
+  
+  /* Contact Info */
+  .contact p {
+    margin: 5px 0;
+    font-size: 16px;
+  }
+  .contact-number { color: #0b6e4f; font-weight: bold; }
+  .email { color: #ff6b6b; font-family: "Courier New", monospace; }
+  .location { color: #374151; font-family: Verdana, sans-serif; }
+  
+  /* Sections */
+  section {
+    margin: 20px 0;
+    text-align: left;
+  }
+  section h2 {
+    font-size: 22px;
+    color: #6c63ff;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+  }
+  section p, section li {
+    font-size: 15px;
+    color: #444;
+    margin-top: 6px;
+  }
+  .skills ul, .projects ul {
+    padding-left: 20px;
+  }
+  
+  /* Actions */
+  .actions {
+    margin-top: 20px;
+  }
+  button {
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 8px;
+    border: none;
+    background: #6c63ff;
+    color: white;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #4a47d6;
+  }
+  
+  /* Dark Theme */
+  .dark-mode {
+    background: #222;
+    color: #f1f1f1;
+  }
+  .dark-mode section h2 {
+    color: #ffb703;
+  }
+  .dark-mode .student-name {
+    color: #ffb703;
+  }
